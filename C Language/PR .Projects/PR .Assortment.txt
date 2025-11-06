@@ -1,0 +1,155 @@
+#include<stdio.h>
+
+int main(){
+    
+    //WRITE A PROGRAM TO FIND ALL THE NEGATIVE ELEMENT FROM A GIVEN 1D ARRAY
+    
+    int size,i;
+    int row,col,j;
+    printf("Finding Negative Element From 1D Array\n");
+    printf("Enter Array Size :");
+    scanf("%d",&size);
+    
+    int arr[size];
+    
+    printf("Enter Array Element :\n");
+    
+    for (i = 0; i < size; i++)
+    {
+        printf("a[%d] =",i);
+        scanf("%d",&arr[i]);
+    }
+    
+    printf("Negative Element From Array :");
+    
+    for (i = 0; i < size; i++)
+    {
+        if(arr[i] < 0)
+        {
+            printf("%d",arr[i]);
+        }
+    }
+    
+    // WRITE A PROGRAM TO FIND THE LARGEST ELEMENT FROM A GIVEN 2D ARRAY
+    
+    printf("\n\nEnterRow Size :");
+    scanf("%d",&row);
+    
+    printf("Enter col size :");
+    scanf("%d",&col);
+    
+    int arr1[row][col];
+    
+    printf("Enter Array Element :\n");
+    for (int i = 0; i < row; i++)
+    {
+        for (int j = 0; j < col; j++)
+        {
+            printf("a[%d][%d] = ",i,j);
+            scanf("%d",&arr1[i][j]);
+        }
+    }
+    
+    int largest = arr1[0][0];
+    
+    for(int i = 0; i < row; i++)
+    {
+        for(int j = 0; j < col; j++)
+        {
+            if(arr1[i][j] > largest)
+            {
+                largest = arr1[i][j];
+            }
+        }
+    }
+    
+    printf("The Largest Element is :%d\n",largest);
+    
+    // WRITE A PROGRAM TO FIND THE TRANSPOSE MATRIX OF A GIVEN 2D ARRAY
+    
+    printf("\n\nFinding Transpose Matrix of a given 2D array\n");
+    printf("Enter The Array's Row Size :");
+    scanf("%d",&row);
+    
+    printf("Enter The Array,s Column Size :");
+    scanf("%d",&col);
+    
+    int arr2[row][col];
+    
+    printf("Enter Array,s Element :\n");
+    for (i = 0; i < row; i++)
+    {
+        for (j = 0; j < col; j++)
+        {
+            printf("a[%d][%d] =",i,j);
+            scanf("%d",&arr2[i][j]);
+        }
+    }
+    
+    printf("The Transpose Matrix of The Array :\n");
+    for (i = 0; i < col; i++)
+    {
+        for (j = 0; j < row; j++)
+        {
+            printf("%d",arr2[j][i]);
+        }
+        printf("\n");
+    }
+    
+    // WRITE A PROGRAM TO PRINT AND FIND THE SUM OF ALL ELEMENT OF A GIVEN ROW & COLUMN FROM A 2D ARRAY
+    
+    printf("\n\nFinding Sum of All Element of a given Row and Column from a 2D Array\n");
+    printf("\nEnter the Array,s Row Size :");
+    scanf("%d",&row);
+    
+    printf("Enter the Array,s Column Size :");
+    scanf("%d",&col);
+    
+    int arr3[row][col];
+    
+    printf("Enter Array,s Element :\n");
+    for (i = 0; i < row; i++)
+    {
+        for (j = 0; j < col; j++)
+        {
+            printf("a[%d][%d] =",i,j);
+            scanf("%d",&arr3[i][j]);
+        }
+    }
+    
+    int rowNumber, columnNumber;
+    
+    printf("\nEnter Row Number :");
+    scanf("%d",&rowNumber);
+    
+    printf("Element of row %d :",rowNumber);
+    for (j = 0; j < col; j++)
+    {
+        printf("%d",arr3[rowNumber][j]);
+    }
+    
+    int rowSum = 0;
+    for(j = 0; j < col; j++)
+    {
+        rowSum += arr3[rowNumber][j];
+    }
+    printf("\nThe Sum of Row %d :%d\n",rowNumber,rowSum);
+    
+    printf("\nEnter Column Number :");
+    scanf("%d",&columnNumber);
+    
+    printf("Element of Column %d :",columnNumber);
+    for (i = 0; i < row; i++)
+    {
+        printf("%d",arr3[i]
+        [columnNumber]);
+    }
+    
+    int columnSum = 0;
+    for (i = 0; i < row; i++)
+    {
+        columnSum += arr3[i]
+        [columnNumber];
+    }
+    printf("\nThe Sum of Column %d :%d\n",columnNumber,columnSum);
+}

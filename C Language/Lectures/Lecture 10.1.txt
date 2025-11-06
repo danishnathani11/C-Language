@@ -1,0 +1,41 @@
+#include<stdio.h>
+
+void cube()
+{
+    printf("Finding Cube of a given number using UDF\n");
+    
+    int num, cube = 0;
+    printf("Enter Any Number :");
+    scanf("%d",&num);
+    
+    cube = num * num * num;
+    
+    printf("Cube of the given number is : %d\n",cube);
+}
+
+void divide()
+{
+    printf("\n\nChecking if a given number is Divisible by both 3 & 5 or not using UDF\n");
+    
+    int a;
+    printf("Enter number :");
+    scanf("%d",&a);
+    
+    if (a%3 == 0 && a%5 == 0)
+    {
+        printf(" The given number is Divisible by both 3 & 5");
+    }
+    else
+    {
+        printf("The given number is not Divisible by both 3 & 5");
+    }
+}
+
+int main()
+{
+    // WRITE A PROGRAM TO FIND THE CUBE OF A GIVEN NUMBER USING UD
+    cube();
+    
+    // WRITE A PROGRAM TO FIND THE CUBE OF A GIVEN NUMBER IS DIVISIBLE BY BOTH 3 & 5 OR NOT USING UDF
+    divide();
+}

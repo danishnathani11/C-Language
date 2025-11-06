@@ -1,0 +1,70 @@
+#include<stdio.h>
+int main(){
+    int a, b, c, num1, num2, num3, num4;
+    
+    // TO FIND THE MINIMUM VALUE FREOM THE GIVEN THREE NUMBERS
+    
+    printf("To find the Minimum Value From the Given Three Numbers\n");
+    printf("\nEnter 1st Value :");
+    scanf("%d",&a);
+    printf("Enter 2nd Value :");
+    scanf("%d",&b);
+    printf("Enter 3rd Value :");
+    scanf("%d",&c);
+    
+    if (a < b){
+        if(a < c){
+            printf("The Minimum Value :%d",&a);
+        }else {
+            printf("The Minimum Value :%d",&b);
+        }
+    }   else {
+        if (b < c){
+            printf("The Minimum Value :%d",b);
+        }  else {
+            printf("The Minimum Value :%d\n",c);
+        }
+    }
+     // TO FIND THE MAXIMUM VALUE FROM GIVEN FOUR NUMBERS
+     
+     printf("\n\nTo Find The Maximum Value From Given Four Number\n");
+     printf("\nEnter 1st Number :");
+     scanf("%d",&num1);
+     printf("Enter 2nd Number :");
+     scanf("%d",num2);
+     printf("Enter 3rd Number :");
+     scanf("%d",&num3);
+     printf("Enter 4th Number :");
+     scanf("%d",&num4);
+     
+     if(num1 > num2){
+         if(num1 > num2){
+             if(num1 > num4){
+                 printf("Maximum Value is 1st Number%d",num1);
+             } else {
+                 printf("Maximum Value is  4th Number%d",num4);
+             }
+             } else {
+                 if(num3 > num4){
+                     printf("Maximum Value is 3rd Number%d",num3);
+                 }
+                  else {
+                     printf("Maximumm Value is 4th Number%d",num4);
+                 }
+             }  
+             } else {
+                if(num2 > num3){
+                    if(num2 > num4){
+                        printf("Maximum Value is 2nd Number%d",num2);
+                    } else  {
+                        printf("Maximum Value is 4th Number%d",num4);
+                    }
+                    } else {
+                        if(num3 > num4){
+                            printf("Maximum Value is 3rd Number%d",num3);
+                        } else {
+                            printf("Maximum Value is 4th Number%d",num4);
+                        }
+                    }
+                } 
+             }

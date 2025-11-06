@@ -1,0 +1,82 @@
+#include<stdio.h>
+
+int main(){
+    
+    // WRITE A PROGRAM TO FIND THE LENGTH OF A 1D ARRAY
+    
+    printf("Printing the Lenght of 1D Array\n");
+    
+    int size;
+    
+    printf("Enter Array Size :");
+    scanf("%d",&size);
+    
+    int arr[size];
+    
+    printf("Enter Array Element :\n");
+    
+    for(int i = 0; i < size; i++)
+    {
+        printf("a[%d] =",i);
+        scanf("%d",&arr[i]);
+    }
+    
+    printf("Lenght of the Array :%d\n",size);
+    
+    // WRITE A PROGRAM TO FIND THE AVERAGE OF A 1D ARRAY
+    
+    printf("\nFinding the Average of 1D array\n");
+    
+    int length,i;
+    float sum = 0,avg;
+    
+    printf("Enter the Array Size :");
+    scanf("%d",&length);
+    
+    int arr1[length];
+    
+    for(int i = 0; i < length; i++)
+    {
+       printf("a[%d] =",i);
+       scanf("%d",&arr1[i]);
+       sum = sum + arr1[i];
+    }
+    
+    avg = sum / length;
+    
+    printf("Average of the Array :%.1f\n",avg);
+    
+    // WRITE A PROGRAM TO PERFORM THE ADDITION OPERATION OF TWO 1D ARRAY & STORE IT IN ANOTHER ARRAY. KEEP IN MIND THAT BOTH ARRAY SIZES MUST BE THE SAME 
+    
+    printf("\nPerforming Addition of two 1D Arrays\n");
+    
+    int S;
+    
+    printf("Enter Array Size  :");
+    scanf("%d",&S);
+    
+    int arrA[S], arrB[S], arrC[S];
+    printf("\nEnter Array A's Element :\n");
+    
+    for(i = 0; i < S; i++)
+    {
+        printf("a[%d] =",i);
+        scanf("%d",&arrA[i]);
+    }
+    
+    printf("\nEnter Array B's Element :\n");
+    
+    for(i = 0; i < S; i++)
+    {
+        printf("b[%d] =",i);
+        scanf("%d",&arrB[i]);
+    }
+    
+    printf("\nSum of A and B :\n");
+    
+    for(i = 0; i < S; i++)
+    {
+        arrC[i] = arrA[i] + arrB[i];
+        printf("%d\n",arrC[i]);
+    }
+}

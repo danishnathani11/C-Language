@@ -1,0 +1,66 @@
+#include <stdio.h>
+
+int main()
+{
+    // Write a Program to check whether a string is a palindrome or not without using string functions.
+    printf("Finding if the string is pallindrome or not without using string functions\n");
+    char str[20], strrev[20] = {'\0'};
+    int i, length = 0, count = 0;
+
+    printf("Enter a String: ");
+    gets(str);
+
+    //length
+    for(i = 0; str[i] != '\0'; i++){
+        length++;
+    }
+
+     //reverse
+    for(i=length-1; i >= 0; i--){
+        strrev[length-i-1] = str[i];
+    }
+
+    for(count=1,i = 0;i < length; i++){
+        if(strrev[i] != str[i])
+        {
+            count = 0;
+        }
+    } 
+
+    if(count == 1){
+        printf("String is Pallindrome");
+    }else {
+        printf("String is not Pallindrome");
+    }  
+    
+}
+
+#include<stdio.h>
+
+int main() {
+    // Write a Program to count the frequency of each character in a given string.
+    printf("Finding frequency of characters in a given string\n");
+    char s[1000];
+    int i, j, count = 0, n;
+
+    printf("Enter the String : ");
+    gets(s);
+
+    // Calculate the length of the string
+    for (n = 0; s[n]; n++);
+
+    printf("Frequency count character in string:\n");
+
+    for (i = 0; i < n; i++) {
+        count = 1;
+        if (s[i]) {
+            for (j = i + 1; j < n; j++) {
+                if (s[i] == s[j]) {
+                    count++;
+                    s[j] = '\0';
+                }
+            }
+            printf(" %c => %d \n", s[i], count);
+        }
+    }
+}

@@ -1,0 +1,30 @@
+#include<stdio.h>
+
+int main()
+{
+    int units,charges,gst;
+    float total;
+
+    printf("Enter the Units : ");
+    scanf("%d",&units);
+
+    if(units<=50)
+    {
+        charges = units*0.50;
+    }else if(units<=100)
+    {
+        charges = (units-50)*0.75+25;
+    }else if(units<=250)
+    {
+        charges = (units-100)*1.20+100;
+    }
+    else
+    {
+        charges = (units-250)*1.50+220;
+    }
+    
+    gst = charges*0.20;
+    total = charges + gst;
+
+    printf("Your Bill is : %.2f",total);
+}

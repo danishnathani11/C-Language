@@ -1,0 +1,32 @@
+#include<stdio.h>
+int main(){
+    int a, b, num;
+    
+    // TO FIND THE MIMINUM OF FROM  THE GIVEN TWO NUMBERS
+    
+    printf("To Find the Minimum of From the Given Two Numbers\n");
+    printf("\nEnter the 1st Value :");
+    scanf("%d",&a);
+    printf("Enter the 2nd Value :");
+    scanf("%d",&b);
+    
+    if(a > b){
+        printf("The Minimum Value :%d",b);
+    }else {
+        printf("The Minimum Value :%d\n",a);
+    }
+    // TO FIND IF THE GIVEN NUMBER IS NEUTRAL,+ve, or -ve
+    
+    printf("\nTo Find If the Given Number is Neutral, Positive or Negative\n");
+    printf("\nEnter any Number :");
+    scanf("%d",&num);
+    
+    if(num > 0){
+        printf("The Number is Positive");
+    }else 
+    if(num < 0){
+        printf("The Number is Negative");
+    }else {
+        printf("The Number is Nuetral");
+    }
+}

@@ -1,0 +1,57 @@
+#include<stdio.h>
+int main(){
+    int x, y, z, a, b, q, w, temp, t, v;
+    
+    //SWAP USING THIRDD VARIABLE
+    
+    printf("Swapping Using Third Variable\n");
+    printf("\nEnter the Value of q :");
+    scanf("%d",&q);
+    printf("Enter the Value of w :");
+    scanf("%d",&w);
+    
+    temp = q;
+    q = w;
+    w = temp;
+    printf("Value of q After Swapping :%d\n",q);
+    printf("Value of w After Swapping :%d\n",w);
+    
+    ///SWAP WITHOUT USING THIRD VARIABLE
+    
+    printf("\nSwapping Without Using Third Variable\n");
+    printf("\nEnter the Value of t :");
+    scanf("%d",&t);
+    printf("Enter the Value of v :");
+    scanf("%d",&v);
+    t = t + v;
+    v = t - v;
+    t = t - v;
+    
+    printf("Value of q After Swapping :%d",t);
+    printf("\nValue of w Ater Swapping :%d\n",v);
+    
+    //(x+y)^2. (x+y)^2 = (x+y)(x+y)(x-y)*(x-y);
+    
+    printf("\nTo Perform Operation on Following Expression : (x+y)^2.(x-y)^2\n");
+    printf("\nEnter the Value of x :");
+    scanf("%d",&x);
+    printf("Enter the Value of y :");
+    scanf("%d",&y);
+    printf("Enter the Value of Y :");
+    scanf("%d",&y);
+    z = (x+y)(x+y)(x-y)*(x-y);
+    printf("The Answer of Above Formula :%d\n",a);
+    
+    //(x+y)^3
+    
+    printf("\nTO Perform Operation on Following Experssion : (x+y)^3\n");
+    printf("\nEnter the Value of x :");
+    scanf("%d",&x);
+    printf("Enter the Value of y :");
+    scanf("%d",&y);
+    b = (x+y)(x+y)(x+y);
+    printf("The Answer of The Above Formula is :%i",b);
+    
+    
+    
+}

@@ -1,0 +1,92 @@
+Answer : 1
+
+
+#include<stdio.h>
+#include<string.h>
+
+int main (){
+    
+    // WRITE A PROGRAM TO CHECK IF A GIVEN PASSWORD IS STRONG OR NOT 
+    
+    printf("Checking if the Password is Strong or not \n");
+    
+    char password[100];
+    
+    int length, hasLetter = 0, hasDigit =  0, hasSpecial = 0;
+    
+    printf("Create Your Password :");
+    scanf("%s",password);
+    
+    length = strlen(password);
+    
+    if (length < 6)
+    {
+        printf("Your Password is not Strong.\n");
+    }else{
+        for (int i = 0; i < length; i++)
+        {
+            if (password[i] >='a'&&password[i] <='z')
+            hasLetter = 1;
+            else if (password[i] >='A'&&password[i] <='Z')
+            hasLetter = 1;
+            else if (password[i] >= '0'&& password[i] <='9')
+            hasDigit = 1;
+            else
+            hasSpecial = 1;
+        }
+        
+        if (hasLetter && hasDigit && hasSpecial)
+        printf("Your Password is Strong\n");
+        else
+        printf("Your Password is not Strong\n");
+    }
+}
+
+
+
+
+Answer : 2
+
+
+#include<stdio.h>
+#include<string.h>
+
+int main (){
+
+
+
+
+// WRITE A PROGRAM TO CREATE A LOGIN MECHANISM BY ENTERING THE RIGHT EMAIL & PASSWORD YOU CAN COMPARE IT WITH YOUR DESIRED EMAIL & PASSWORD 
+    
+    printf("Checking if the given Email or Password are correct to login\n");
+    
+    char email[100],password[100];
+    char desiredEmail[100],desiredPassword[100];
+    
+    // GET DESIRED EMAIL AND PASSWORD FROM THE USER
+    
+    printf("Enter your Desired Email :");
+    scanf("%s",desiredEmail);
+    
+    printf("Enter your Desired Password :");
+    scanf("%s",desiredPassword);
+    
+    // GET USER INPUT FOR EMAIL AND PASSWORD
+    
+    printf("Enter your Email :");
+    scanf("%s",email);
+    
+    printf("Enter your password");
+    scanf("%s",password);
+    
+    // COMPARE THE ENTERED EMAIL AND PASSWORD WITH THE DESIRED ONES 
+    
+    if (strcmp(email,desiredEmail) == 0 && strcmp(password,desiredPassword) == 0)
+    {
+        printf("Login Successful...\n");
+    }
+    else
+    {
+        printf("Login failed.Invalid Credential.\n");
+    }
+}

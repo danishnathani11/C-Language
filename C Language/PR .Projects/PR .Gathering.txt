@@ -1,0 +1,68 @@
+#include<stdio.h>
+
+float addition (float num1, float num2)
+{
+    return num1 + num2;
+}
+
+float subtraction (float num1, float num2)
+{
+    return num1 - num2;
+}
+
+float multiplication (float num1, float num2)
+{
+    return num1 * num2;
+}
+
+float division (float num1, float num2)
+{
+    return num1 / num2;
+}
+int modulus ( int num1, int num2)
+{
+    return num1 % num2;
+}
+
+int main(){
+    int choice;
+    float num1, num2;
+    
+    while (1) 
+    {
+        printf("\nPress 1 for +\nPress 2 for -\nPress 3 for *\nPress 4 for /\nPress 5 for %%\nPress 0 for Exit\n");
+        printf("Enter Your Choice :");
+        scanf("%d",&choice);
+        
+      if (choice == 0)
+      {
+          printf("Exiting the Program ...\n");
+          break;
+      }
+      
+      printf("Enter the First Number :");
+      scanf("%f",&num1);
+      printf("Enter Second Number :");
+      scanf("%f",&num2);
+      
+      switch (choice)
+      {
+          case 1 : printf("Addition of %.2f and %.2f is %.2f\n",num1, num2,addition(num1,num2));
+          break;
+          case 2 : printf("Subtraction of %.2f and %.2f is %.2f\n",num1, num2,subtraction(num1,num2));
+          break;
+          case 3 : printf("Multiplication of %.2f and %.2f is %.2f\n",num1, num2,multiplication(num1,num2));
+          break;
+          case 4 : if (num2 != 0) printf("Division of %.2f and %.2f is %.2f\n",num1, num2,division(num1,num2));
+          else
+          printf("Error! Division by Zero is not Allowed\n");
+          break;
+          case 5 : if (num2 != 0) printf("Modulus of %.0f and %.0f is %d\n", num1, num2,modulus((int)num1,(int)num2));
+          else
+          printf("Error! Modulus by Zero is not Allowed\n");
+          break;
+          default:
+          printf("Invalid Choice! Please Enter a Valid Option.\n");
+       }
+    }
+}

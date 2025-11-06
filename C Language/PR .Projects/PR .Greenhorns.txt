@@ -1,0 +1,42 @@
+#include<stdio.h>
+int main(){
+    float  C, F, bs, gs, hra, da, ta, angle1, angle2, angle3;
+    
+    //Convert Degree Celsiuis To Fahrenheit
+    
+    printf("Enter Degree in Celsius :");
+    scanf("%f",&C);
+    F =(C*9/5) + 32;
+    printf("Temperature in Fahrenhiet %f\n",F);
+    
+    //Finding Gross Salary
+    
+    printf("\nEnter the Basic Salary :");
+    scanf("%f",&bs);
+    printf("Enter the HRA Salary Percentage :");
+    scanf("%f",&hra);
+    printf("Enter the DA Salary Percentage :");
+    scanf("%f",&da);
+    printf("Enter the TA Salary Percentage :");
+    scanf("%f",&ta);
+    
+    hra = (hra/100)*bs;
+    da = (da/100)*bs;
+    ta = (ta/100)*bs;
+    
+    gs = bs + hra + da + ta;
+    
+    printf("Gross Salary :%f\n",gs);
+    
+    //FIND THE THIRD ANGLE OF A RIGHT ANGLE TRAINGLE
+    
+    angle1 = 90;
+    printf("\nEnter Angle 2 of a Right Angle Traingle :");
+    scanf("%f",&angle2);
+    angle3 = 180 - (angle1 + angle2);
+    printf("Angle 3 : %f",angle3);
+    
+    
+    
+    
+}

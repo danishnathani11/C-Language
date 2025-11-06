@@ -1,0 +1,43 @@
+#include<stdio.h>
+
+void reverseArray (int *start, int *end)
+{
+    int temp;
+    
+    while (start < end)
+    {
+        temp = *start;
+        *start = *end;
+        *end = temp;
+        start++;
+        end--;
+    }
+}
+
+int main()
+{
+    int arr[5];
+    int *start, *end;
+    
+    printf("Enter the Array's size :");
+    int size;
+    scanf("%d",&size);
+    
+    printf("\nEnter Array Eleement :\n");
+    for (int i = 0; i < size; i++)
+    {
+        printf("a[%d] = ",i);
+        scanf("%d",&arr[i]);
+    }
+    
+    start = &arr[0];
+    end = &arr[size - 1];
+    
+    reverseArray (start , end);
+    
+    printf("Reversed Array Element :\n");
+    for (int i = 0; i < size; i++)
+    {
+        printf("%d\n",arr[i]);
+    }
+}

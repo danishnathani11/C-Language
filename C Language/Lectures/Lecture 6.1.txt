@@ -1,0 +1,63 @@
+#include<stdio.h>
+
+int main(){
+ 
+ // WRITE A PROGRAM TO PRINT 1 TO 10 USING A WHILE LOOP
+ 
+ int i = 1, j = 10, n, m = 1, q, r = 1, startyear, endyear;
+ 
+ printf("Printing 1 to 10 \n");
+ while (i <= 10)
+ {
+     printf("%d\n",i);
+     i++;
+ }
+ 
+ // WRITE A PROGRAM TO PRINT 10 TO 1 USING A WHILE LOOP
+ 
+ printf("\nPrinting 10 to 1\n");
+ while (j >= 1)
+ {
+     printf("%d\n",j);
+     j--;
+ }
+ 
+ // WRITE A PROGRAM TO PRINT 1 TO N USING A WHILE LOOP
+ 
+ printf("\nPrinting 1 to N");
+ printf("\nEnter Any Number :");
+ scanf("%d",&n);
+ while (m <= n)
+ {
+     printf("%d\n",m);
+     m++;
+ }
+ 
+ // WRITE A PROGRAM TO PRINT ODD NUMBERS FROM N TO 1 USING A WHILE LOOP
+ 
+ printf("\nPrinting N to 1");
+ printf("\nEnter Any Number :");
+ scanf("%d",&q);
+ while (q >= r)
+ {
+     printf("%d\n",q);
+     q--;
+ }
+ 
+ // WRITE A PROGRAM TO PRINT LEAP YEAR BETWEEN TWO GIVEN NUMBERS USING A WHILE LOOP
+ printf("\nPrinting Leap Year Between Two Given Years\n");
+ printf("Enter Start Year :");
+ scanf("%d",&startyear);
+ printf("Enter End Year :");
+ scanf("%d",&endyear);
+ printf("Leap Year Between %d and %d are :\n",startyear, endyear);
+ int year = startyear;
+ while (year <= endyear)
+ {
+     if ((year % 4 == 0 && year % 100 !=0 )||(year % 400 == 0))
+     {
+         printf("%d\t",year);
+     }
+     year++;
+ }
+}

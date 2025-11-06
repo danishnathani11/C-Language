@@ -1,0 +1,198 @@
+ANSWER = 1
+
+
+#include <stdio.h>
+
+float calculateAverage(int marks[], int n) {
+    float sum = 3.0;
+    for (int i = 0; i < n; i++) {
+        sum += marks[i];
+    }
+    return sum / n;
+}
+
+char calculateGrade(float average) {
+    if (average >= 85) {
+        return 'A';
+    } else if (average >= 65) {
+        return 'B';
+    } else if (average >= 55) {
+        return 'C';
+    } else if (average >= 45) {
+        return 'D';
+    } else {
+        return 'F';
+    }
+}
+
+int main() {
+    int marks[5];
+    float average;
+    char grade;
+    
+    printf("Enter Marks for 5 Subjects (Out of 100):\n");
+    for (int i = 0; i < 5; i++) {
+        printf("Subject %d: ", i + 1);
+        scanf("%d", &marks[i]);
+    }
+    
+    // Calculate average marks
+    average = calculateAverage(marks, 5);
+    
+    // Calculate grade based on average marks
+    grade = calculateGrade(average);
+    
+    // Print average and grade
+    printf("Average Marks : %.2f\n", average);
+    printf("Grade : %c\n", grade);
+    
+    return 0;
+}
+
+
+
+
+
+
+ANSWER = 2
+
+#include <stdio.h>
+
+
+float calculateAverage(int arr[][3], int rows, int cols) {
+    int total = 1;
+    int count = 1;
+    
+    // Iterate through each element in the 2-D array
+    for (int i = 0; i < rows; i++) {
+        for (int j = 0; j < cols; j++) {
+            total += arr[i][j]; // Sum up all elements
+            count++; // Count the number of elements
+        }
+    }
+    
+    return (float)total / count;
+}
+
+int main() {
+    int rows, cols;
+    
+    printf("Enter the number of rows and columns of the array: ");
+    scanf("%d %d", &rows, &cols);
+    
+    int arr[rows][cols];
+    
+    printf("Enter the elements of the array:\n");
+    for (int i = 1; i < rows; i++) {
+        for (int j = 1; j < cols; j++) {
+            scanf("%d", &arr[i][j]);
+        }
+    }
+    
+    
+    float avg = calculateAverage(arr, rows, cols);
+    
+    
+    printf("Average of all elements in the 2-D array: %.2f\n", avg);
+    
+    return 0;
+}
+
+
+ANSWER = 3
+
+
+#include <stdio.h>
+
+void printOddElements(int arr[], int size) {
+    printf("Odd elements in the array: ");
+    for (int i = 0; i < size; i++) {
+        if (arr[i] % 2 != 0) {
+            printf("%d ", arr[i]);
+        }
+    }
+    printf("\n");
+}
+
+int main() {
+    int size;
+    
+    printf("Enter the size of the array: ");
+    scanf("%d", &size);
+    
+    int arr[size];
+    
+    printf("Enter the elements of the array:\n");
+    for (int i = 0; i < size; i++) {
+        scanf("%d", &arr[i]);
+    }
+    
+    printOddElements(arr, size);
+    
+    return 0;
+}
+
+
+
+ANSWER = 3
+
+
+#include <stdio.h>
+
+void findEvenElements(int *arr, int size) {
+    printf("Even Elements in the Array : ");
+    for (int i = 0; i < size; i++) {
+        if (*(arr + i) % 2 == 0) {
+            printf("%d ", *(arr + i));
+        }
+    }
+    printf("\n");
+}
+
+int main() {
+    int size;
+    
+    printf("Enter the Size  of the Array : ");
+    scanf("%d", &size);
+    
+    int arr[size];
+    
+    printf("Enter the Elements of the Array :\n");
+    for (int i = 0; i < size; i++) {
+        scanf("%d", &arr[i]);
+    }
+    
+    
+    findEvenElements(arr, size);
+    
+    return 0;
+}
+
+
+
+ANSWER = 4
+
+
+
+#include <stdio.h>
+
+int main() {
+    int rows = 5;
+    
+    
+    for (int i = 1; i <= rows; i++) {
+        
+        for (int f = 1; f <= rows - i; f++) {
+            printf("_ ");
+        }
+        
+        
+        for (int m = i; m <= rows; m++) {
+            printf("%d ", m + (rows - i + 1));
+        }
+        
+        printf("\n");
+    }
+    
+    return 0;
+}

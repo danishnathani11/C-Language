@@ -1,0 +1,55 @@
+#include<stdio.h>
+
+int main(){
+    
+    // WRITE A PROGRAM TO PRINT ALL ALPHABETS FROM A TO Z BY SKIPPING 3 ALPHABETS USING DO WHILE LOOP
+    
+    printf("Printing all Alphabets from A to Z by Skipping 3 Alphabets using do while loop\n");
+    
+    char a ='a';
+    printf("Output\n");
+    
+    do{
+        printf("%c",a);
+        a = a + 4;
+      }while(a <= 'z');
+      
+      // WRITE A PROGRAM TO COUNT THE TOTAL NUMBER OF DIGITS IN A NUMBER
+      
+      printf("\n\nCounting Total Number of Digits in a Number");
+      
+      int n, count = 0;
+      printf("Enter a Number :");
+      scanf("%d",&n);
+      
+      
+      while(n!=0)
+      {
+          n = n/10;
+          count++;
+      }
+      printf("The Total Number of Digit in The given number is :%d\n",count);
+      
+      // WRITE A PROGRAM TO FIND THE SUM OF A FIRST AND THE LAST DIGIT OF A NUMBER
+      
+      printf("\nPrinting the Sum of a First and the Last Digit of a given Number\n");
+      
+      int num, firstdigit, lastdigit, sum;
+      
+      printf("Enter Any Number :");
+      scanf("%d",&num);
+      
+      lastdigit = num % 10;
+      
+      while(num >= 10)
+      {
+          num = num/10;
+      }
+      
+      firstdigit = num;
+      sum = firstdigit + lastdigit;
+      
+      printf("Output\n");
+      printf("The Sum of First and Last Digit :%d\n",sum);
+      
+}

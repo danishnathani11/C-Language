@@ -1,0 +1,113 @@
+#include<stdio.h>
+
+int main(){
+    
+    // WRITE A PROGRAM TO PERFORM THE MERGE OPERATION OF TWO 1D ARRAY & STORE IT IN ANOTHER ARRAY KEEP IN MIND THAT BOTH ARRAY SIZES IS DIFFERENT 
+    
+    printf("Merging tow 1D Arrays\n");
+    
+    int sizeA, sizeB, sizeC, i;
+    
+    printf("Enter Array A's Size :");
+    scanf("%d",&sizeA);
+    
+    int arrA[sizeA];
+    
+    printf("\nEnter Array A's Element :\n");
+    
+    for(i = 0; i < sizeA; i++)
+    {
+        printf("a[%d] =",i);
+        scanf("%d",&arrA[i]);
+    }
+    printf("\nEnter Array B's Size :");
+    scanf("%d",&sizeB);
+    
+    int arrB[sizeB];
+    
+    printf("\nEnter Array B's Element :\n");
+    
+    for(i = 0; i < sizeB; i++)
+    {
+        printf("b[%d] =",i);
+        scanf("%d",&arrB[i]);
+    }
+    
+    
+    sizeC = sizeA +sizeB;
+    
+    int arrC[sizeC];
+    
+    for(i = 0; i < sizeA; i++)
+    {
+        arrC[i] = arrA[i];
+    }
+    
+    for(i = 0; i < sizeB; i++)
+    {
+        arrC[sizeA +i] = arrB[i];
+    }
+    
+    printf("\nArray C is :");
+    
+    for(i = 0; i < sizeC; i++)
+    {
+        printf("%d",arrC[i]);
+    }
+    
+    // WRITE A PROGRAM TO FIND LEAP YEARS  BETWEEN TWO GIVEN NUMBERS AND STORE THEM IN AN ARRAY ANDD THEN PRINT THAT ARRAY
+    
+    printf("\n\nFinding Leap Years Between two given Numbers");
+    
+    int firstYear, secondYear, count = 0;
+    
+    printf("\nEnter the Fist Number :");
+    scanf("%d",&firstYear);
+    
+    printf("\nEnter the Second Number :");
+    scanf("%d",&secondYear);
+    
+    int leapYear[secondYear - firstYear + 1];
+    
+    for(i = firstYear; i <= secondYear; i++)
+    {
+        if((i % 4 == 0 && i % 100 != 0)||(i % 400 == 0))
+        {
+            leapYear[count] = i;
+            count++;
+        }
+    }
+    
+    printf("The Array :");
+    
+    for(i = 0; i < count; i++)
+    {
+        printf("%d",leapYear[i]);
+        if(i!= count - 1)
+        {
+            printf(",");
+        }
+    }
+    
+    // WRITE A PROGRAM TO FIND SPUARE OF EACH ELEMENT FROM THE GIVEN ARRAY 
+    
+    printf("\n\nFinding Square of Each Element in the Given Array\n");
+    
+    int size;
+    
+    printf("Enter Array Size :");
+    scanf("%d",&size);
+    
+    int arr[size];
+    
+    printf("The Square are :");
+    
+    for(i = 0; i < size; i++)
+    {
+        printf("%d",arr[i] * arr[i]);
+        if(i!=size-1)
+        {
+            printf(",");
+        }
+    }
+}

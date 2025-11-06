@@ -1,0 +1,48 @@
+#include<stdio.h>
+
+int main(){
+    
+    // WRITE A PROGRAM TO  PRINT 1 TO 10 USING A DO-WHILE LOOP
+    
+    printf("Printing 1 to 10 using do-while loop\n");
+    
+    int i = 1,num, N, q = 2, A, num1 = 0, num2 = 1;
+    do {
+        printf("%d\n",i);
+        i++;
+    }while(i<=10);
+    
+    // WRITE A PROGRAM TO PRINT 10 TO 1 USING FOR LOOP
+    
+    printf("\nPrinting 10 to 1 using for loop\n");
+    for(int num = 10; num >= 1; num--)
+    {
+        printf("%d\n",num);
+    }
+    
+    // WRITE A PROGRAM TO PRINT EVEN NUMBERS FROM 1 TO N USING A DO-WHILE LOOP
+    
+    printf("\nPrinting Even numbers from 1 to N using do-while loop\n");
+    printf("Enter the Value of N :");
+    scanf("%d",&N);
+    do{
+        printf("%d",q);
+        q = q + 2;
+    }while(q <= N);
+    
+    // WRITE A PROGRAM TO PRINT THE FIBONACCI SERIES UP TO N NUMBERS USING FOR LOOP
+    
+    printf("\nFibonacci Series up to N number using for loopp\n");
+    printf("Enter the Value of A :");
+    scanf("%d",&A);
+    
+    printf("\nFibonnacci Series up to %d number :",A);
+    printf("%d,%d",num1,num2);
+    for(int i = 3; i <= A; i++)
+    {
+        int nextnum = num1 + num2;
+        printf("%d",nextnum);
+        num1 = num2;
+        num2 = nextnum;
+    }
+}

@@ -1,0 +1,58 @@
+#include <stdio.h>
+
+int sizeArray ;
+
+
+int arrayFun(int array[sizeArray])
+{
+   int sum = 0;
+   for(int i = 0; i < sizeArray; i++)
+   {
+       printf("a[%d]: ", i);
+       scanf("%d", &array[i]);
+       sum = sum + array[i];
+   }
+   
+   for(int i = 0; i < sizeArray; i++)
+   {
+       printf("%d\t", array[i]);
+   }
+   
+   return sum;
+
+}
+
+int main()
+{
+    printf("Write a Program to find the sum of all 1D Array elements by passing an array as argument using UDF\n");
+    printf("Enter the array size : ");
+    scanf("%d",&sizeArray);
+    int array[sizeArray];
+    int sumTotal = arrayFun(array);
+    printf("\nSum : %d", sumTotal);
+}
+
+
+
+#include <stdio.h>
+
+int strLen(char str[]) {
+    int length = 0;
+    while (str[length] != '\0') {
+        length++;
+    }
+    return length;
+}
+
+int main() {
+    char String[100];
+    
+    printf("Write a Program to find the length of the String by passing a string as an argument using UDF\n");
+    
+    printf("Enter any string: ");
+    scanf("%s", String);
+
+    int length = strLen(String);
+    printf("Length of the given string is: %d\n", length);
+
+}

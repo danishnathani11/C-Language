@@ -1,0 +1,28 @@
+/* 
+Write a program to perform all arithmetic operator
+*/
+#include<stdio.h>
+int main(){
+    int num1 = 12;
+    int num2 = 6;
+    
+    int sum;
+    int sub;
+    int multi;
+    int div;
+    float mod;
+    
+    sum = num1+num2;
+    sub = num1-num2;
+    multi = num1*num2;
+    div = num1/num2;
+    mod = num1%num2;
+    
+    printf("Addition of 12 and 6 : %i",sum);
+    printf("\nSubstraction of 12 and 6 : %i",sub);
+    printf("\nMultiplication of 12 and 6 : %i",multi);
+    printf("\ndivision of 12 and  6 : %i",div);
+    printf("Remender of 12 and 6 : %f",mod);
+    
+    
+}

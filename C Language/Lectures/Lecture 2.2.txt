@@ -1,0 +1,55 @@
+#include <stdio.h>
+int main (){
+    float pi =3.14;
+    float r;
+    printf("Area of Circle");
+    printf("\nEnter the value of Radius :");
+    scanf("%f",&r);
+    printf("\nArea of Circle = %f\n",pi*r*r);
+    
+    //AREA OF RECTANGLE
+    float l;
+    float b;
+    printf("Area of Rectangle \n");
+    printf("\n Enter the lenght of Rectangle :");
+    scanf("%f",&l);
+    printf("Enter the breath of Rectangle :");
+    scanf("%f",&b);
+    printf("\nArea of Rectangle :%f\n",l*b);
+    
+    //AREA OF TRIANGLE
+    float half = 0.5;
+    float base;
+    float height;
+    printf("Area of Traingle\n");
+    printf("\n Enter the base of Traingle :");
+    scanf("%f",&base);
+    printf("Enter the Height of Traingle :");
+    scanf("%f",&height);
+    printf("\nArea of Traingle :%f",half*base*height);
+    
+    //SIMPLE INTEREST
+    int P;
+    int R;
+    int T;
+    printf("\nSimple Interest");
+    printf("\nEnter the Princple Amount :");
+    scanf("%d",&P);
+    printf("Enter the Rate :");
+    scanf("%d",&R);
+    printf("Enter the Time :");;
+    scanf("%d",&T);
+    printf("\n Simple Interest :%d\n",P*R*T);
+    
+    //PERIMETER OF CIRCLE
+    float radius;
+    printf("\nPerimeter of Circle");
+    printf("\nEnter the Radius of Circle :");
+    scanf("%f",&radius);
+    printf("\nPerimeteer of Circle :%f",2*pi*radius);
+    
+    
+    
+    
+    
+}

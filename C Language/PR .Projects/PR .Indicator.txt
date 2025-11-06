@@ -1,0 +1,56 @@
+#include<stdio.h>
+#include<string.h>
+
+int main ()
+{
+    // WRITE A PROGRAM TO FIND THE LENGTH OF A STRING USING A POINTER 
+    
+    printf("Finding the Length of the String using Pointer \n");
+    
+    char a[100], *ptr;
+    int count = 0;
+    
+    printf("Enter the String :");
+    scanf("%s",a);
+    
+    ptr = a;
+    while(*ptr != '\0')
+    {
+        count++;
+        ptr++;
+    }
+    printf("Length of the String is :%d",count);
+}
+
+
+
+#include<stdio.h>
+
+void cube (int *arr, int size)
+{
+    printf("Cube of the given number is :\n");
+    for(int i = 0; i < size; i++)
+    {
+        printf("%d\t",arr[i]*arr[i]*arr[i]);
+    }
+}
+
+int main()
+{
+    int size;
+    printf("Enter Array Size :");
+    scanf("%d",&size);
+    
+    int arr[size][size];
+    
+    printf("Enter Element :\n");
+    for (int i = 0; i < size; i++)
+    {
+        for (int j = 0; j < size; j++)
+        {
+            printf("a[%d][%d] :",i,j);
+            scanf("%d",&arr[i][j]);
+        }
+    }
+    cube ((int *)arr, size*size);
+}
